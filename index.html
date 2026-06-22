@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+      body{
+        transition: background-color 0.3s;
+        height: 90vh;
+        display:flex; 
+        justify-content: center;
+        align-items: center;
+        gap: 50px;
+      }
+      button{
+        background-color: rgb(255, 227, 227);
+        padding: 10px 20px;
+        font-size: 16px;
+        cursor: pointer;
+        border:none; 
+        box-shadow: 0px 2px 10px rgba(0,0,0,0.3);
+        transition: all 0.5s;
+      }
+      
+      button:hover{
+    transform: scale(1.1);
+}
+      
+    </style>
+</head>
+<body>
+    <button onclick="changeColorRed()">Red</button>
+    <button onclick="changeColorBlue()">Blue</button>
+    <button onclick="changeColorGreen()">Green</button>
+    <button onclick="changeColorYellow()">Yellow</button>
+    <button onclick="changeColorPurple()">White</button>
+   
+  <script src="./script.js"></script>
+</body>
+</html>
